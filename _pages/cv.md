@@ -1,6 +1,7 @@
 ---
 layout: cv
 permalink: /cv/
+cv_format: rendercv
 title: cv
 nav: true
 nav_order: 4

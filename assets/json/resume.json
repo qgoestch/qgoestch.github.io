@@ -10,20 +10,33 @@
     "location": {
       "address": "",
       "postalCode": "",
-      "city": "Seattle",
-      "countryCode": "US",
-      "region": "Washington"
+      "city": "Valbonne",
+      "countryCode": "FR",
+      "region": "Provence-Alpes-Côte d'Azur"
     },
     "profiles": []
   },
   "work": [
+    {
+      "name": "Université Côte d'Azur, Géoazur",
+      "location": "Valbonne, France",
+      "position": "CNRS Postdoctoral Researcher",
+      "url": "",
+      "startDate": "2026-06-01",
+      "endDate": "",
+      "summary": "Postdoctoral position within the SENSEI project, funded by the European Union.",
+      "highlights": [
+        "Experimental and metrological validation of novel photonic approaches for environmental observation.",
+        "Use natural sources as physical references to test the sensitivity, stability, and instrumental limits of new fiber sensing approaches."
+      ]
+    },
     {
       "name": "University of Washington",
       "location": "Seattle, USA",
       "position": "Postdoctoral Researcher",
       "url": "",
       "startDate": "2024-01-01",
-      "endDate": "",
+      "endDate": "2025-12-31",
       "summary": "Postdoctoral scholarship at the School of Oceanography studying the capabilities of distributed acoustic sensing (DAS) to record low frequency baleen whale vocalizations.",
       "highlights": [
         "Develop automated tools to detect and localize fin and blue whale calls with DAS",
