@@ -48,9 +48,17 @@
 - title: Experience
   type: time_table
   contents:
+    - title: CNRS Postdoctoral Researcher
+      institution: Université Côte d'Azur, Géoazur
+      year: 2026 - ongoing
+      description:
+        - Postdoctoral position within the SENSEI project, funded by the European Union.
+        - Experimental and metrological validation of novel photonic approaches for environmental observation.
+        - Use natural sources as physical references to test the sensitivity, stability, and instrumental limits of new fiber sensing approaches.
+
     - title: Postdoctoral Researcher
       institution: University of Washington, Seattle, USA
-      year: 2024 - ongoing
+      year: 2024 - 2026
       description:
         - Postdoctoral scolarship at the School of Oceanography.
         - Study the capabilities of distributed acoustic sensing (DAS) to record low frequency baleen whale vocalizations.
